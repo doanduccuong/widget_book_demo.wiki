@@ -3,6 +3,7 @@
 **Live:** https://doanduccuong.github.io/widget_book_demo/
 
 ## Components
+- [Dropdown Text Field](DropdownTextField) (`DropdownTextField`) — Path: `Core/Text Field`
 - [Vault Card](VaultCard) (`VaultCard`) — Path: `Molecules/Cards/VaultCard`
 
 ## New components
